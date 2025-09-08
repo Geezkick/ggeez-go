@@ -1,0 +1,12 @@
+{
+  "username": "Player9699",
+  "password": "",
+  "balance": 500,
+  "subscription": "Free",
+  "high_score": 500,
+  "settings": {
+    "sound": true,
+    "difficulty": "Hard",
+    "theme": "ACCENT"
+  }
+}
